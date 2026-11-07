@@ -2,10 +2,10 @@
 
 [English README](../README.md) · [中文首页](../README.zh-CN.md)
 
-Current version: **0.5.2**, with six callable Skills and all 13 original workflows preserved as editable modules. The repository is `Felix-Yang-369/Felix.Y-Workflow`; the marketplace and plugin IDs remain `felix-workflows`. The commands below require a Codex CLI that includes `codex plugin`.
+Current version: **0.5.3**, with six callable Skills and all 13 original workflows preserved as editable modules. The repository is `Felix-Yang-369/Felix.Y-Workflow`; the marketplace and plugin IDs remain `felix-workflows`. The commands below require a Codex CLI that includes `codex plugin`.
 
-> Version 0.5.2 includes the six-entry architecture and confirmed academic-note refinements. Both GitHub and editable-source installation are supported; preserve your own source edits before updating.
-> 0.5.2 包含六类入口架构和本轮确认的学科笔记规则，可从 GitHub 或可编辑源码安装；更新前保留自己的源码修改。
+> Version 0.5.3 includes the detailed company analysis framework under Industry Notes. Both GitHub and editable-source installation are supported; preserve your own source edits before updating.
+> 0.5.3 包含行业笔记中的详细公司分析框架，可从 GitHub 或可编辑源码安装；更新前保留自己的源码修改。
 
 ## Install from GitHub
 
@@ -83,11 +83,11 @@ If similarly named standalone Skills or an older plugin are present, compare the
 codex plugin list --marketplace felix-workflows --json
 ```
 
-Check `version: "0.5.2"`, `installed: true`, and `enabled: true`, plus the expected source directory. Compare source and cache files when preserving local edits, then test a harmless workflow in a new conversation. File consistency, actual Skill behavior, and visual checks of changed business pages are separate forms of verification.
+Check `version: "0.5.3"`, `installed: true`, and `enabled: true`, plus the expected source directory. Compare source and cache files when preserving local edits, then test a harmless workflow in a new conversation. File consistency, actual Skill behavior, and visual checks of changed business pages are separate forms of verification.
 
 ## 中文说明
 
-当前版本为 **0.5.2**，包含六类入口、完整保留的 13 个原工作流模块和两份新增金融方法。安装命令见上方；仓库名为 `Felix.Y-Workflow`，插件与市场标识继续使用 `felix-workflows`。调用时使用上方六个入口，旧名用于查找模块。
+当前版本为 **0.5.3**，包含六类入口、完整保留的 13 个原工作流模块和两份新增金融方法。安装命令见上方；仓库名为 `Felix.Y-Workflow`，插件与市场标识继续使用 `felix-workflows`。调用时使用上方六个入口，旧名用于查找模块。
 
 需要自行编辑时，克隆到自己控制的位置，进入该目录执行 `codex plugin marketplace add .`，再安装插件。用 `codex plugin marketplace list` 确认当前注册的来源；如果同名市场指向 GitHub 或别的目录，先保留该来源的修改，再按上方“切换来源”命令移除市场注册并登记本地目录。长期修改保存到 `plugins/felix-workflows/`，入口 `SKILL.md` 和详细 `workflow.md` 可分别编辑，保存后重新安装，并在新聊天验证。
 

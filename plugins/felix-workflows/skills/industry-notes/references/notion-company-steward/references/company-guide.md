@@ -31,7 +31,7 @@
 
 ### 公司品牌配色
 
-- 公司页面全部 H1 使用本笔记主题色作为文本背景色，包括简介、业务板块、商业模式、组织与经营。
+- 公司页面全部 H1 使用本笔记主题色作为文本背景色，包括简介、业务板块、财务分析、公司架构。
 - 先用本笔记已定义或使用过的主题色；没有时，从相邻同公司或明确适用于本主题的笔记中查找已有定义。以下品牌取色规则仅在两处均无定义、需要新确定颜色时使用。
 - 颜色依据母公司官方视觉形象、企业 Logo 或公开品牌规范，不从产品线、临时活动、封面图、管理者照片或第三方设计推断。
 - 多品牌控股集团默认使用母集团企业色，除非页面明确研究的是某个子公司。
@@ -42,59 +42,61 @@
 
 ### 公司研究模板
 
-INTRODUCTION 不计入章节序号，使用未编号的 H1；后续正式章节从 I 开始。公司页顶部属性与表格视图的普通字段以总部、创始人为前两项，企业名称仍为标题，其余属性保持相对次序。
+详细公司分析用于新建详细笔记、深入研究或大幅整理。一级结构固定为未编号的 INTRODUCTION 简介，加 I. BUSINESS SECTORS 业务板块、II. FINANCIAL ANALYSIS 财务分析、III. CORPORATE STRUCTURE 公司架构三章。按实际披露取舍二、三级内容，使用实际板块名称。普通公司页仍按工作流的简短概览组织。公司页顶部属性与表格视图的普通字段以总部、创始人为前两项，企业名称仍为标题，其余属性保持相对次序。
 
-此模板用于新建或大幅整理公司研究正文。业务板块单独作为一级章节；商业模式放在简介中。按公司特点增删二级内容，不需要的章节可省略。实际新增列表项应使用加粗双语标签、块内换行与真正的 Notion 编号列表；`NOTE_THEME_COLOR_bg` 需要替换为实际预设背景色。
+实际新增列表项应使用加粗双语标签、块内换行与真正的 Notion 编号列表。将 `NOTE_THEME_COLOR_bg` 替换为实际预设背景色。
 
 ```text
 # INTRODUCTION 简介: {color="NOTE_THEME_COLOR_bg"}
 ## A. Overview 概述:
-### a. Definition 定义:
-i. **Definition 定义:** 一句话说明公司是谁、主要做什么
-ii. **Headquarters 总部:** 总部所在地；与数据库属性口径一致
-iii. **Founder 创始人:** 默认只写最核心的一位创始人姓名；中国姓名有可核实英文名时采用“英文名 中文姓名”；特殊情况单独审核
-iv. **Leadership 领导人:** 现在公司的实际控制人或 CEO，只填写姓名，不附加职务、日期、来源或其他备注
-### b. Positioning 定位:
-i. **Industry 行业:** 所属行业及产业链位置
-ii. **Scale 规模:** 营收、市值或估值、利润、员工或用户规模，并注明期间与口径
-iii. **Core Advantage 核心优势:** 可验证的主要优势
+### a. Company Profile 公司概况:
+i. **Names 企业名称:** 有可靠依据的英文简称 中文简称, 英文全称 中文全称；按实际名称填写
+ii. **Definition 定义:** 一句话说明所研究的主体是谁、做什么；成立与关键沿革按需就近说明
+iii. **Positioning 产业链定位:** 主要行业及其在产业链中的角色
+iv. **Market Standing 行业地位:** 按可验证的市场、地区与期间说明同业位置
+### b. Geographic Footprint 地域布局:
+i. **Headquarters 总部:** 对照国家或地区加都市圈的属性口径，按需补充实际总部城市
+ii. **Key Locations 主要据点:** 关键区域办公室、研发、生产或运营据点及用途
 ### c. Business Model 商业模式:
 i. **Value Proposition 价值主张:** 为哪些客户解决什么问题
-ii. **Revenue Model 收入模式:** 主要收入来源与收费方式
-iii. **Cost Structure 成本结构:** 主要成本及其驱动因素
+ii. **Revenue Model 收入模式:** 集团的主要收入来源与收费方式
+iii. **Cost Drivers 成本驱动:** 主要成本和影响成本的因素
 
 # I. BUSINESS SECTORS 业务板块: {color="NOTE_THEME_COLOR_bg"}
-## A. First Business 第一业务:
+## A. [实际板块名称]:
 ### a. Products and Services 产品与服务:
-i. **Main Products 主要产品:** 主要产品、服务及目标客户
-ii. **Brands and Subsidiaries 品牌与子公司:** 相关品牌、子公司或旗下业务；区分法律实体与产品
-### b. Business Position 业务地位:
-i. **Business Role 业务角色:** 在产业链或市场中的位置
-ii. **Business Contribution 业务贡献:** 有数据时说明收入、利润或用户贡献及期间
-## B. Second Business 第二业务:
-### a. Products and Services 产品与服务:
-i. **Main Products 主要产品:** 主要产品、服务及目标客户
-### b. Business Position 业务地位:
-i. **Business Role 业务角色:** 在产业链或市场中的位置
-i. **Business Contribution 业务贡献:** 有数据时说明贡献及期间
-（按需继续增加业务板块）
+i. **Business Scope 业务范围:** 主要产品、服务与业务角色；按需说明对手、优势与风险
+### b. Customers and Supply Chain 客户与供应链:
+i. **Customers 客户:** 目标客群、销售渠道与有依据的主要客户
+ii. **Supply Chain 供应链:** 关键投入、合作伙伴、供应商及依赖
+### c. Brands and Subsidiaries 品牌与子公司:
+i. **Business Entities 业务主体:** 列出相关事业群、品牌与子公司，标清各自身份及关系
+## B. [下一实际板块名称]:
+（按实际业务复用适用小节）
 
-# II. DEVELOPMENT HISTORY 发展历史: {color="NOTE_THEME_COLOR_bg"}
-## A. Milestones 发展历程:
-i. **Year 年份:** 关键事件及其影响
-## B. Ownership and Management 股权与管理:
-i. **Controller 控制人:** 实际控制人或主要股东
-ii. **Governance 治理结构:** 重要治理安排、收购或分拆关系
+# II. FINANCIAL ANALYSIS 财务分析: {color="NOTE_THEME_COLOR_bg"}
+## A. Financial Performance 财务表现:
+i. **Revenue and Profitability 营收与盈利:** 营收、增长率、利润或利润率及其变化原因
+ii. **Cash Flow and Financial Position 现金流与财务状况:** 现金流、资产负债与适用的行业指标
+## B. Segment Contribution 板块贡献:
+i. **Segment Results 分部业绩:** 按披露口径比较各分部的收入、利润与贡献；必要时说明抵销或口径差异
+## C. Listing Status 上市情况:
+i. **Listing Details 上市信息:** 核对实际上市主体、交易所和证券代码；私有主体按实际情况说明
 
-# III. COMPETITIVE LANDSCAPE 竞争格局: {color="NOTE_THEME_COLOR_bg"}
-## A. Competitors 竞争对手:
-i. **Competitor 竞争对手:** 主要对手及竞争维度
-## B. Strengths and Risks 优势与风险:
-### a. Strengths 优势:
-i. 具体优势及支撑依据
-### b. Risks 风险:
-i. 主要经营、竞争、监管或财务风险
+# III. CORPORATE STRUCTURE 公司架构: {color="NOTE_THEME_COLOR_bg"}
+## A. Management Team 管理团队:
+i. **Key Executives 核心高管:** 核实在任人员与职务
+## B. Management Responsibilities 管理分工:
+i. **Division of Responsibilities 职责划分:** 说明总部、核心高管及事业群之间的职责和决策权限
+## C. Ownership and Control 股权控制:
+i. **Shareholders and Controller 股东与控制人:** 说明主要股东、实际控制人及控制关系
+ii. **Voting Rights 表决权:** 持股比例与表决权有差异时分别说明，按需解释协议或控制链
 ```
+
+- 业务板块优先采用官方披露的经营分部。未披露时按实际业务线划分并说明依据；分部、事业群、法律实体和品牌分别标明。客户与供应链跟随对应业务；重大依赖的财务影响在第二章解释。
+- 财务数据注明主体、期间、币种与口径。集团与上市子公司的数字、估值与市值分别标明。上市信息作为正文内容，属性继续遵循企业字段规范。
+- 第一章按业务说明各板块做什么，第三章按管理关系说明谁负责。数据库的 `领导人` 字段沿用现行姓名口径，团队和职责写在正文。
+- 既有重要历史沿革就近归入简介或相关业务。保留有价值的竞争与风险内容，集团行业地位、竞争优势和全局性经营风险可在简介概括，具体业务的对手、优势与风险归第一章，影响财务结果的风险归第二章。模板更新只作用于获准新建或重整的正文。
 
 不设置单独的来源章节。研究时仍应核实重要事实；除非用户明确要求，来源不作为正文栏目添加。数据库属性放在数据库里，除非正文需要解释或上下文，否则不重复抄写。已有罗马数字正文列表继续保留。
 

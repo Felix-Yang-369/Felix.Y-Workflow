@@ -6,7 +6,7 @@
   </picture>
 
   <p>用可编辑的 Markdown，构建自己的个人工作流库。</p>
-  <p><strong>0.5.2 · 学科笔记与行业笔记优先 · MD 独立编辑</strong></p>
+  <p><strong>0.5.3 · 学科笔记与行业笔记优先 · MD 独立编辑</strong></p>
   <p><a href="README.md">English</a> · <strong>简体中文</strong></p>
   <p><a href="#快速开始">快速开始</a> · <a href="#六大领域">六大领域</a> · <a href="#自定义规则">自定义规则</a> · <a href="#文档导航">文档导航</a></p>
 </div>
@@ -21,7 +21,7 @@ FELIX WORKFLOW 将 Felix 的常用工作流程打包为一个 Codex 插件，覆
 
 ## 六大领域
 
-**0.5.2 提供六个入口，前两位为学科笔记和行业笔记。** 原 13 项工作流模块及全部资源保留，当前规则纳入用户逐条确认的修订；四类笔记视觉模块归入对应笔记入口；创作管理负责个人博客、抖音和小红书作品。
+**0.5.3 提供六个入口，前两位为学科笔记和行业笔记。** 原 13 项工作流模块及全部资源保留，当前规则纳入用户逐条确认的修订；四类笔记视觉模块归入对应笔记入口；创作管理负责个人博客、抖音和小红书作品。
 
 | 顺序 | 一级入口 | 调用名称 | 职责 | 独立文件 |
 |:--|:--|:--|:--|:--|
@@ -32,9 +32,11 @@ FELIX WORKFLOW 将 Felix 的常用工作流程打包为一个 Codex 插件，覆
 | 5 | [学习管理](plugins/felix-workflows/skills/learning-management/SKILL.md) | `$learning-management` | 抽象／具象讲解及课程评估 | [3 个原有模块](docs/workflows.md#learning) |
 | 6 | [创作管理](plugins/felix-workflows/skills/creative-management/SKILL.md) | `$creative-management` | 个人博客、抖音与小红书作品 | [3 份平台规范](docs/workflows.md#creative) |
 
-> 0.5.2 已同步到 GitHub，也可从本地维护源码安装。需要自行编辑规则时，使用[源码安装说明](docs/installation.md)。
+> 0.5.3 已同步到 GitHub，也可从本地维护源码安装。需要自行编辑规则时，使用[源码安装说明](docs/installation.md)。
 
 学科笔记已整合本轮确认的固定导论与封面双栏、可选第五级 Core Questions、已有布局保留、H1 英文 `and` → `&`，以及数据库字段、进度、难度与主题色规则。完整更新见[变更记录](CHANGELOG.md)。
+
+**0.5.3 更新企业分析。** [公司研究模板](plugins/felix-workflows/skills/industry-notes/references/notion-company-steward/references/company-guide.md#公司研究模板) 采用未编号的简介，加业务板块、财务分析、公司架构三章。
 
 **0.5.2 新增：学科笔记细节规范**
 

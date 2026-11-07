@@ -6,6 +6,11 @@ Version notes preserved from the previous README. The 0.4.21 entry describes loc
 
 以下版本说明从旧首页完整迁入；0.4.21 为本地源码说明，此记录不代表已发布 GitHub Release。
 
+## 0.5.3 · Company analysis framework · 2026-11-06
+
+- 详细公司分析采用未编号的 INTRODUCTION 简介，加 I. BUSINESS SECTORS 业务板块、II. FINANCIAL ANALYSIS 财务分析、III. CORPORATE STRUCTURE 公司架构三章。
+- 客户和供应链归对应业务，上市信息归财务分析，公司架构按管理团队、管理分工、股权控制组织。普通公司页继续采用简短概览。
+
 ## 0.5.2 · Academic-note formulas, columns, and supporting content · 2026-10-24
 
 - 重要公式使用 inline equation，在第五级原生罗马数字条目中按“标题行 → 正文第一行单个 `oxed{}` 公式 → 正文第二行起解释”书写。公式框内只保留核心形式化表达，名称、释义和推导逻辑放在下方；同步清理示例中的框内解释文字。
