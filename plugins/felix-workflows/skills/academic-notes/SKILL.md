@@ -12,8 +12,9 @@ description: 为 Felix 维护 Notion 中的学科知识树、学科数据库、�
 | 学科数据库视图、属性、布局或规范本身 | [学科数据库规范](references/notion-academic-database-manager/workflow.md) |
 | 学科正文、章节、知识归属、公式、列表或双栏 | [学科笔记规范](references/notion-note-steward/workflow.md)，配套参考按下方任务条件读取 |
 | 配合具体知识点的正文插图或概念图 | [学科插图](references/academic-illustration/workflow.md)，并按目标正文需要读取相关格式规则 |
-| 学科图解封面、系列海报或封面提示词 | [学科封面](references/secondary-discipline-cover/workflow.md)及其要求的模板与系列资源 |
-| 写实摄影、真实场景或材质的学科封面 | [写实学科封面](references/photorealistic-discipline-cover/workflow.md)及其模板与参考图 |
+| 默认学科封面、分支系列、场景适配、2.0 封面提示词 | [2.0学科封面图](../discipline-cover-v2/SKILL.md)，按此入口执行 |
+| 指定旧版图解封面、旧版系列海报或其提示词 | [学科封面](references/secondary-discipline-cover/workflow.md)及其要求的模板与系列资源 |
+| 指定完整写实摄影或照片改编的学科封面 | [写实学科封面](references/photorealistic-discipline-cover/workflow.md)及其模板与参考图 |
 
 正文类任务均读取[共同执行与验收规则](references/notion-note-steward/references/completion-workflow.md)；新建、补充或深化知识时读取[教材与讲义参考规则](references/notion-note-steward/references/academic-sources.md)，整理格式时读取[格式指南](references/notion-note-steward/references/format-guide.md)。混合任务读取实际涉及的规范，纯格式整理不自动扩展为内容研究。
 

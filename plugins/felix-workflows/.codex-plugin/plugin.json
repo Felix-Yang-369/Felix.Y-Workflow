@@ -1,6 +1,6 @@
 {
   "name": "felix-workflows",
-  "version": "0.5.3",
+  "version": "0.6.0",
   "description": "Felix 的学科笔记、行业笔记、金融、日程、学习与个人作品工作流",
   "author": {
     "name": "Felix Yang"
@@ -8,8 +8,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "FELIX WORKFLOW",
-    "shortDescription": "学科笔记、行业笔记与四类个人管理工作流",
-    "longDescription": "学科笔记和行业笔记为前两个一级入口，分别承接笔记正文及相关封面、插图和 Logo；创作管理负责个人博客、抖音和小红书作品，金融、日程和学习管理继续独立维护。原十三项工作流全文与全部参考素材完整保留。",
+    "shortDescription": "学科笔记、2.0学科封面图、行业笔记与四类个人管理工作流",
+    "longDescription": "学科笔记和行业笔记为前两个一级入口，分别承接笔记正文及相关封面、插图和 Logo；创作管理负责个人博客、抖音和小红书作品，金融、日程和学习管理继续独立维护。新增独立入口「2.0学科封面图」，按学科机制选择场景并统一系列排版。",
     "developerName": "Felix Yang",
     "category": "Productivity",
     "brandColor": "#55786D",

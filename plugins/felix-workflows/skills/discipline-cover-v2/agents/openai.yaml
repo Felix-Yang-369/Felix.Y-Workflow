@@ -1,0 +1,6 @@
+interface:
+  display_name: "2.0学科封面图"
+  short_description: "按学科机制选择不同场景，制作双行标题与辅助图解统一的系列封面"
+  default_prompt: "使用 $discipline-cover-v2 制作学科封面图，逐科选择能表现核心机制的场景，保留统一排版与辅助图解。"
+policy:
+  allow_implicit_invocation: true

@@ -1,6 +1,6 @@
 # 一级入口与独立模块索引
 
-0.5.1 本地架构。下列顺序为维护导航顺序；宿主技能列表的最终排序由 Codex 界面决定。
+0.6.0 本地架构。下列顺序为维护导航顺序；宿主技能列表的最终排序由 Codex 界面决定。
 
 | 顺序 | 一级入口 | 调用 | 职责 |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | 4 | [日程管理](../skills/schedule-management/SKILL.md) | `$schedule-management` | 课程、考试与日历 |
 | 5 | [学习管理](../skills/learning-management/SKILL.md) | `$learning-management` | 抽象／具象讲解及课程评估 |
 | 6 | [创作管理](../skills/creative-management/SKILL.md) | `$creative-management` | 个人博客、抖音与小红书作品 |
+| 7 | [2.0学科封面图](../skills/discipline-cover-v2/SKILL.md) | `$discipline-cover-v2` | 按学科机制设计差异化场景与系列封面 |
 
 ## 完整保留的原工作流
 
